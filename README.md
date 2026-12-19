@@ -66,6 +66,26 @@ The specific test:
 - Measure what changes — aggregation, solubility, microtubule binding.
 - **We predict a shift. We do not claim it works. The cell reports.**
 
+## Synthesis validated (2026-12-18)
+
+We sent a 300-base fragment of TAU to Twist Bioscience for physical synthesis.
+They read the strand back by next-generation sequencing. The result:
+
+- **NGS insert sequences agree with the reference** - PASS
+- **Junction sequences agree with the reference** - PASS
+- **Yield** - 2,761 ng (specification: > 1,000 ng) - PASS
+
+The certificate of analysis (redacted, no payment details) and the NGS readback
+plot are in `synthesis/`:
+
+- `synthesis/twist_coa_redacted.pdf` - the Twist Bioscience Certificate of Analysis
+- `synthesis/twist_ngs_graph.png` - GC content and read depth across the plasmid
+
+What this does and does not mean: it confirms the DNA write is real and
+synthesizable - a TAU-derived strand, physically made, read back, and matching
+the design. It does not close the open question above. What a positive spectral
+gap means in a cell is still for the cell to report.
+
 ## The one claim that verifies itself
 
 Independently, we encode data into DNA and decode it back losslessly —

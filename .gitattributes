@@ -1,0 +1,6 @@
+# Binary assets — never apply line-ending conversion (autocrlf would corrupt them)
+*.pdf binary
+*.png binary
+*.gif binary
+*.jpg binary
+*.jpeg binary
