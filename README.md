@@ -6,7 +6,7 @@ inside dying neurons when the disease takes hold.
 
 This repository is a measurement of TAU: the protein sequence back-translated
 to DNA, its spectral gap measured, the strand folded through a deterministic
-**5-D SPIRAL**, and the resulting **hybrid DNA** sequences released for anyone
+**HYBRID DIMENSIONAL SPIRAL FOLD**, and the resulting **hybrid DNA** sequences released for anyone
 to synthesize. **13 products**, reproducible on any machine with one script.
 
 > **Drop-in ready.** The strand is a finished DNA sequence — print the letters
@@ -15,7 +15,7 @@ to synthesize. **13 products**, reproducible on any machine with one script.
 > synthesize, then you test.
 
 <p align="center">
-  <img src="assets/tau.gif" width="800" alt="The tau protein strand, folded through the 5-D spiral">
+  <img src="assets/tau.gif" width="800" alt="The tau protein strand, folded through the HYBRID DIMENSIONAL SPIRAL FOLD">
 </p>
 
 > Part of the **NEUROMITOS** line — the measurement of every neurodegenerative
@@ -30,7 +30,7 @@ We did three things, and nothing more:
    standard genetic code.
 2. **Measured** the spectral gap — the signed real part of the second
    eigenvalue of the strand's 4×4 base-transition matrix.
-3. **Folded** the strand through an additive, non-destructive 5-D spiral, and
+3. **Folded** the strand through an additive, non-destructive HYBRID DIMENSIONAL SPIRAL FOLD, and
    released the result.
 
 We did **not** solve TAU's structure. We did **not** prove misfolding. A
