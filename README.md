@@ -146,6 +146,7 @@ The folding method itself is not included and remains proprietary. See `LICENSE`
 
 ## Links
 
+- **[panmitos.com/tau-whitepaper.html](https://panmitos.com/tau-whitepaper.html)** — the TAU whitepaper: the unfolded protein, its sources, and its Bitcoin anchor.
 - **[panmitos.com](https://panmitos.com/)** — the full PANMITOS™ catalog.
 - **[panmitos.com/chainlock/](https://panmitos.com/chainlock/)** — CHAINLOCK™: every product line hashed, rooted, and locked to the Bitcoin blockchain.
 - **[forged-on-chain.com](https://forged-on-chain.com/)** — FORGED-ON-CHAIN LLC.
