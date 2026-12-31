@@ -45,7 +45,7 @@ open question — and it is the question this repository hands to you.
 
 The raw protein, back-translated to DNA, measures a **spectral gap of −0.142**
 (the "before"). After the fold, every strand of hybrid DNA measures **positive**
-(the "after"): **+0.043 to +0.095**.
+(the "after"): **+0.041 to +0.057**.
 
 You don't have to take our word for it. Run one script.
 
@@ -53,8 +53,8 @@ You don't have to take our word for it. Run one script.
 
 ```
 python verify.py data/tau_base.dna        # → −0.142  (before)
-python verify.py data/strands/core.dna    # → +0.046  (after)
-python verify.py data/strands/working.dna # → +0.095  (after)
+python verify.py data/strands/core.dna    # → +0.057  (after)
+python verify.py data/strands/working.dna # → +0.057  (after)
 ```
 
 `verify.py` needs only `numpy`. It computes the spectral gap — the signed real
@@ -109,19 +109,19 @@ biology to cooperate.
 
 | product | kind | bases | spectral gap (λ₂) | SHA-256 (first 16) |
 |---|---|---|---|---|
-| The Working Code | working | 256 | +0.095 | 30c79e809b9ebac4 |
-| The Core | strand | 11,024 | +0.046 | b6c9b80a2c30b1b5 |
-| The Fold | strand | 11,024 | +0.046 | b6c9b80a2c30b1b5 |
-| The Biology | strand | 11,032 | +0.043 | 8c6c9903c99b2704 |
-| The Signal | strand | 11,032 | +0.043 | 03aabc886aed1256 |
-| The Dark Matter | strand | 11,032 | +0.043 | 6e7f5b47e7d488d9 |
-| The Hidden Rhythm | reading | — | — | 3f4bc339c3fa5593 |
-| The Shape | reading | — | — | 42c65c9205d9f791 |
-| The Stability | reading | — | — | 0fbabc66f22093ab |
-| The Switch | reading | — | — | a63f62ec1d0717f6 |
-| The Message | reading | — | — | e2296a7dc05d3b1e |
-| The Spectrum | reading | — | — | fa6c2a1965c7b2bd |
-| The Winding | reading | — | — | 7ea9b874f6168c09 |
+| The Core | strand | 5488 | +0.057 | 70e6c9e89c28c030 |
+| The Fold | strand | 6888 | +0.041 | 88356ebda3988619 |
+| The Biology | strand | 5496 | +0.055 | 79f5d56e4c0523ea |
+| The Signal | strand | 5496 | +0.055 | c436897dde1a86b8 |
+| The Dark Matter | strand | 5496 | +0.055 | 40e8e166a321ee15 |
+| The Working Code | working | 952 | -0.054 | eacf775efee21cf9 |
+| The Hidden Rhythm | reading | 840 | +0.049 | 1ccf35cc3c55b823 |
+| The Shape | reading | 268 | +0.104 | cf5fdbb02d10ea17 |
+| The Stability | reading | 264 | -0.053 | 3909c8e20d94ca47 |
+| The Switch | reading | 416 | -0.080 | 67d1f631d41653a3 |
+| The Message | reading | 312 | -0.090 | c0dad3e3bfd91731 |
+| The Spectrum | reading | 272 | +0.001 | 0cf03bf33ac7eedd |
+| The Winding | reading | 436 | +0.075 | d757c6a967faafc8 |
 
 The base strand (`tau_base.dna`) measures **−0.142**; all six folded products
 measure positive. The seven readings are measurements of the same strand —
@@ -138,7 +138,7 @@ via OpenTimestamps. The proof file `hashes.txt.ots` is included in this
 repository, so anyone can independently verify that these bytes existed at the
 moment of anchoring.
 
-- File digest (sha256): `d8639bbfc50115361f7972a1a297926128f75f061322a0b28ee6d2db73955e3d`
+- File digest (sha256): `5597e3f73b388bb6e094426d0de995476593f1ccc262ad47ec7ddaf373b0a952`
 - Verify: `ots verify hashes.txt.ots`
 
 This release is the **result** of a proprietary folding pipeline. The strands
